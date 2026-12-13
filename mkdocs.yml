@@ -60,6 +60,14 @@ nav:
                             - Justificantes: proyectos/Productos/EducheckAI/Profesor/Justificantes.md
                       - Alumno:
                             - indice: proyectos/Productos/EducheckAI/Alumno/alum.md
+                            - Dashboard: proyectos/Productos/EducheckAI/Alumno/Dashboard.md
+                            - Materias: proyectos/Productos/EducheckAI/Alumno/Mis materias.md
+                            - Horario: proyectos/Productos/EducheckAI/Alumno/Mi Horario.md
+                            - Asistencia: proyectos/Productos/EducheckAI/Alumno/Asistencias.md
+                            - Entregas: proyectos/Productos/EducheckAI/Alumno/Entregas.md
+                            - Tareas: proyectos/Productos/EducheckAI/Alumno/Tareas.md
+                            - QR: proyectos/Productos/EducheckAI/Alumno/QR.md
+                            - Configuracion: proyectos/Productos/EducheckAI/Alumno/Configuracion.md
                 - Klarify:
                       - índice: proyectos/Productos/Klarify/klarify.md
           - Clientes:
