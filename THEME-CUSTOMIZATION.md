@@ -21,7 +21,7 @@ Reemplazar la apariencia de Material for MkDocs por un theme propio basado en Mk
 
 ### Python
 
-Archivo: `docs/requirements.txt`
+Archivo: `requirements.txt` en la raíz del repositorio
 
 ```txt
 mkdocs>=1.6.0,<2.0.0
@@ -48,8 +48,10 @@ Instalar dependencias:
 
 ```powershell
 pnpm install
-pip install -r docs/requirements.txt
+pip install -r requirements.txt
 ```
+
+Ejecuta el comando desde la raíz del repositorio, donde se encuentra `requirements.txt`.
 
 ## Estructura del theme
 
@@ -261,7 +263,7 @@ La navegación, los botones, el código y los elementos de interfaz no se justif
 ```text
 mkdocs.yml
 package.json
-docs/requirements.txt
+requirements.txt
 src/input.css
 theme/main.html
 theme/theme.yml
